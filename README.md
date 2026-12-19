@@ -28,10 +28,4 @@ School Trip Seat Booking helps students book a seat on the school trip bus and t
 
 ## Team
 
-Product Owner: NAME
-
-Software Developer: NAME
-
-QA Tester: NAME
-
-QA Engineer: NAME
+This is an individual project by Faris Abdulaziz Almatrudi (Class 202, GitHub: VortexFares), who does all 4 roles: Product Owner, Software Developer, QA Tester and QA Engineer.
