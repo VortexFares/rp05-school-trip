@@ -2,7 +2,15 @@
 
 ## About
 
+School Trip Seat Booking helps students book a seat on the school trip bus and tells them right away if they got a seat, are on the waiting list, or are too late.
+
 ## How to use it
+
+1. Open the trip page and press Book at least 3 days before the trip.
+
+2. Read your result: booked, waiting list (the 45 seats are full) or closed.
+
+3. Ask your parent to give consent within 48 hours, or your booking is cancelled.
 
 ## How to add a change
 
