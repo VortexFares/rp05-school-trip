@@ -14,4 +14,18 @@ School Trip Seat Booking helps students book a seat on the school trip bus and t
 
 ## How to add a change
 
+1. Open an issue, then create a branch from it with your name (for example tests-faris).
+
+2. Commit your change with a clear message and open a pull request using the template.
+
+3. A teammate reviews and approves it, then merges it into main. Never merge your own pull request.
+
 ## Team
+
+Product Owner: NAME
+
+Software Developer: NAME
+
+QA Tester: NAME
+
+QA Engineer: NAME
