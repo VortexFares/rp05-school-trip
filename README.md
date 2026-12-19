@@ -20,6 +20,12 @@ School Trip Seat Booking helps students book a seat on the school trip bus and t
 
 3. A teammate reviews and approves it, then merges it into main. Never merge your own pull request.
 
+## How to report a bug
+
+1. Open an issue with the bug label.
+
+2. Write the test case, the wrong line, the expected result and the actual result.
+
 ## Team
 
 Product Owner: NAME
